@@ -1,0 +1,54 @@
+{
+  "node": {
+    "7f119a843fa2b5518ce1519e244ed614191d0d1d40": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2Fhome%2Frunner%2Fworkspace%2Flib%2Fe2b%2Futils.ts%22%2C%5B%7B%22id%22%3A%227f119a843fa2b5518ce1519e244ed614191d0d1d40%22%2C%22exportedName%22%3A%22killDesktop%22%7D%2C%7B%22id%22%3A%227f636b3dd0520a7e4554327a8ab068d788ce95c4e5%22%2C%22exportedName%22%3A%22getDesktop%22%7D%2C%7B%22id%22%3A%227fc1a2322214f876b09bfbb71da80ccaefddf2931e%22%2C%22exportedName%22%3A%22getDesktopURL%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/api/kill-desktop/route": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2Fhome%2Frunner%2Fworkspace%2Flib%2Fe2b%2Futils.ts%22%2C%5B%7B%22id%22%3A%227f119a843fa2b5518ce1519e244ed614191d0d1d40%22%2C%22exportedName%22%3A%22killDesktop%22%7D%2C%7B%22id%22%3A%227f636b3dd0520a7e4554327a8ab068d788ce95c4e5%22%2C%22exportedName%22%3A%22getDesktop%22%7D%2C%7B%22id%22%3A%227fc1a2322214f876b09bfbb71da80ccaefddf2931e%22%2C%22exportedName%22%3A%22getDesktopURL%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser",
+        "app/api/kill-desktop/route": "rsc"
+      }
+    },
+    "7f636b3dd0520a7e4554327a8ab068d788ce95c4e5": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2Fhome%2Frunner%2Fworkspace%2Flib%2Fe2b%2Futils.ts%22%2C%5B%7B%22id%22%3A%227f119a843fa2b5518ce1519e244ed614191d0d1d40%22%2C%22exportedName%22%3A%22killDesktop%22%7D%2C%7B%22id%22%3A%227f636b3dd0520a7e4554327a8ab068d788ce95c4e5%22%2C%22exportedName%22%3A%22getDesktop%22%7D%2C%7B%22id%22%3A%227fc1a2322214f876b09bfbb71da80ccaefddf2931e%22%2C%22exportedName%22%3A%22getDesktopURL%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/api/kill-desktop/route": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2Fhome%2Frunner%2Fworkspace%2Flib%2Fe2b%2Futils.ts%22%2C%5B%7B%22id%22%3A%227f119a843fa2b5518ce1519e244ed614191d0d1d40%22%2C%22exportedName%22%3A%22killDesktop%22%7D%2C%7B%22id%22%3A%227f636b3dd0520a7e4554327a8ab068d788ce95c4e5%22%2C%22exportedName%22%3A%22getDesktop%22%7D%2C%7B%22id%22%3A%227fc1a2322214f876b09bfbb71da80ccaefddf2931e%22%2C%22exportedName%22%3A%22getDesktopURL%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser",
+        "app/api/kill-desktop/route": "rsc"
+      }
+    },
+    "7fc1a2322214f876b09bfbb71da80ccaefddf2931e": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2Fhome%2Frunner%2Fworkspace%2Flib%2Fe2b%2Futils.ts%22%2C%5B%7B%22id%22%3A%227f119a843fa2b5518ce1519e244ed614191d0d1d40%22%2C%22exportedName%22%3A%22killDesktop%22%7D%2C%7B%22id%22%3A%227f636b3dd0520a7e4554327a8ab068d788ce95c4e5%22%2C%22exportedName%22%3A%22getDesktop%22%7D%2C%7B%22id%22%3A%227fc1a2322214f876b09bfbb71da80ccaefddf2931e%22%2C%22exportedName%22%3A%22getDesktopURL%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/api/kill-desktop/route": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2Fhome%2Frunner%2Fworkspace%2Flib%2Fe2b%2Futils.ts%22%2C%5B%7B%22id%22%3A%227f119a843fa2b5518ce1519e244ed614191d0d1d40%22%2C%22exportedName%22%3A%22killDesktop%22%7D%2C%7B%22id%22%3A%227f636b3dd0520a7e4554327a8ab068d788ce95c4e5%22%2C%22exportedName%22%3A%22getDesktop%22%7D%2C%7B%22id%22%3A%227fc1a2322214f876b09bfbb71da80ccaefddf2931e%22%2C%22exportedName%22%3A%22getDesktopURL%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser",
+        "app/api/kill-desktop/route": "rsc"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "sVeDkP6IX+VjNUFbpgHZo34/XodYG7x+9CAnrX3HH7Q="
+}
